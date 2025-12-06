@@ -1,0 +1,75 @@
+{
+  "name": "Renan Santana Documentation",
+  "initialRoute": "introduction",
+  "primaryColor": "#1a88ae",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "icon": "rocket",
+            "pages": [
+              {
+                "title": "Introduction",
+                "path": "introduction",
+                "icon": "star"
+              }
+            ]
+          },
+          {
+            "group": "About PRT",
+            "icon": "users",
+            "pages": [
+              {
+                "title": "About PRT",
+                "path": "about-prt",
+                "icon": "info"
+              },
+              {
+                "title": "Services",
+                "path": "services",
+                "icon": "settings"
+              }
+            ]
+          },
+          {
+            "group": "Community",
+            "icon": "users",
+            "pages": [
+              {
+                "title": "Careers",
+                "path": "careers",
+                "icon": "briefcase"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Repositories API",
+            "icon": "database",
+            "openapi": "openapi.yaml"
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "icon": "clock",
+        "pages": [
+          {
+            "title": "Release History",
+            "path": "changelog",
+            "icon": "history"
+          }
+        ]
+      }
+    ]
+  }
+}
